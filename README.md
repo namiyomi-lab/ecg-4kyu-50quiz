@@ -10,6 +10,8 @@ https://namiyomi-lab.github.io/ecg-4kyu-50quiz/
 
 noteで980円で公開しています。製品版URLはnoteの有料部分に記載しています。
 
+https://note.com/glossy_phlox6741/n/n97dcf9be11be
+
 ## 内容
 
 - 基礎（記録速度・感度・電極位置・波形の意味・間隔・心拍数）
